@@ -8,7 +8,7 @@ Somos uma equipe de Recife que cuida do digital de empresas de todo o Brasil. Em
 
 ### O que fazemos
 
-| | |
+| Frente | O que entregamos |
 |---|---|
 | **Sites** | Rápidos, feitos para converter visita em contato, com medição desde o primeiro dia. |
 | **Tráfego pago** | Google e Meta Ads ligados ao resultado: quanto custa cada cliente, não só cada clique. |
